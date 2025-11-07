@@ -17,5 +17,18 @@ body {
 }
 
 .card_imagen {
-    background: hsl(277, 64%, 61%)
+  height: 240px;
+  background:
+    linear-gradient(hsl(277, 64%, 61%), hsl(277, 64%, 61%)),
+    url("./images/image-header-desktop.jpg") center/cover no-repeat;
+  background-blend-mode: multiply;
+}
+
+.card_contenido {
+    padding: 2.5rem;
+    width: 100%;
+}
+
+.contenido_titulo {
+    font-family:
 }
