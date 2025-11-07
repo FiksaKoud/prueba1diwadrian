@@ -10,6 +10,7 @@ body {
 
 .card {
     background-color: hsl(244, 37%, 16%);
+    color: hsl(0, 0%, 100%);
     border-radius: 10px;
     overflow: hidden;
     display: flex;
@@ -20,7 +21,7 @@ body {
   height: 240px;
   background:
     linear-gradient(hsl(277, 64%, 61%), hsl(277, 64%, 61%)),
-    url("./images/image-header-desktop.jpg") center/cover no-repeat;
+    url("./images/image-header-mobile.jpg") center/cover no-repeat;
   background-blend-mode: multiply;
 }
 
@@ -36,12 +37,12 @@ body {
 }
 
 .contenido_titulo span {
-    color: var(hsl(277, 64%, 61%));
+    color: hsl(277, 64%, 61%);
 }
 
 .contenido_texto {
     margin-top: 1.25rem;
-    color: var(hsl(0, 0%, 100%, 0.75));
+    color: hsl(0, 0%, 100%, 0.75);
     line-height: 1.6;
 }
 
@@ -55,12 +56,12 @@ body {
 .estadistica_numero {
     font-size: 1.5rem;
     font-weight: 700;
-    color: var(hsla(0, 0%, 100%, 0.6))
+    color: hsla(0, 0%, 100%, 0.6);
 }
 
 .estadistica_etiqueta {
     font-family: 'Lexend Deca', sans-serif;
-    color: var(hsl(0, 0%, 100%));
+    color: hsla(0, 0%, 100%, 0.6);
     text-transform: uppercase;
     font-size: 0.75rem;
     margin-top: 3px;
@@ -68,5 +69,9 @@ body {
 }
 
 @media (min-width: 375px) {
-    
+    .estadisticas {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
 }
