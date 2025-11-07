@@ -9,20 +9,21 @@ body {
 }
 
 .card {
-    background-color: hsl(244, 37%, 16%);
+    background-color: hsl(244, 38%, 16%);
     color: hsl(0, 0%, 100%);
     border-radius: 10px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
+    max-width: 1110px;
 }
 
 .card_imagen {
-  height: 240px;
-  background:
-    linear-gradient(hsl(277, 64%, 61%), hsl(277, 64%, 61%)),
-    url("./images/image-header-mobile.jpg") center/cover no-repeat;
-  background-blend-mode: multiply;
+    height: 240px;
+    background:
+      linear-gradient(hsl(277, 64%, 61%), hsl(277, 64%, 61%)),
+      url("./images/image-header-mobile.jpg") center/cover no-repeat;
+    background-blend-mode: multiply;
 }
 
 .card_contenido {
@@ -42,21 +43,21 @@ body {
 
 .contenido_texto {
     margin-top: 1.25rem;
-    color: hsl(0, 0%, 100%, 0.75);
+    color: hsla(0, 0%, 100%, 0.75);
     line-height: 1.6;
 }
 
 .estadisticas {
     margin-top: 2rem;
     display: flex;
-    flex-direction: column; 
+    flex-direction: column;
     gap: 1.5rem;
 }
 
 .estadistica_numero {
     font-size: 1.5rem;
     font-weight: 700;
-    color: hsla(0, 0%, 100%, 0.6);
+    color: hsl(0, 0%, 100%);
 }
 
 .estadistica_etiqueta {
@@ -68,10 +69,29 @@ body {
     letter-spacing: 1px;
 }
 
-@media (min-width: 375px) {
-    .estadisticas {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-    }
+
+@media (min-width: 768px) {
+
+  .card {
+    flex-direction: row-reverse;
+  }
+
+  .card_imagen {
+    width: 50%;
+    height: auto;
+    background:
+      linear-gradient(hsl(277, 64%, 61%), hsl(277, 64%, 61%)),
+      url("./images/image-header-desktop.jpg") center/cover no-repeat;
+  }
+
+  .card_contenido {
+    width: 50%;
+    padding: 4rem;
+  }
+
+  .estadisticas {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
 }
